@@ -5,7 +5,7 @@ A device is a peace of software representing one ore more physically present dev
 A channel is a physically present communication interface such as RS232, TCP, UDP etc. The channel is the object that is used to talk to the device attached to the V-Control PC. A Device in V-Control doesn't care what kind of channel is used. You can send the same command via RS232 or TCP, it depends only which channel is selected as target for a command.
 ## Tasks
 Tasks are a group of commands. The simplest type of task is a cuelist. A task should be only a part of the whole show. You can compare tasks with functions, methods or subs in other programing languages. A task is always running in its own thread, the only exception is if a task is called from another task as function.
-## Cuelists
+### Cuelists
 A cuelist contains one command after each other an is processed from top to bottom. Cuelists only know a limited number of branch commands such as “Repeat”, “CallAsFunction” or “CallAsThread”.
-## Scripts
+### Scripts
 A script also contain commands, but compared to cuelists they are more complex. A script is written in Basic and has all advantages of an object oriented programing language. You can do complex branching conditions such as if..then..else, read values from a device and store them in a variable for later processing etc.
